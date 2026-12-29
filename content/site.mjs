@@ -5,8 +5,8 @@ export const SITE = {
   url: 'https://www.pammillerhomeloans.com',
   name: 'Pam Miller Home Loans',
   tagline: 'Fairway Independent Mortgage Corporation · Frisco, Texas',
-  updated: '2026-11-18',
-  updatedHuman: 'November 18, 2026',
+  updated: '2026-12-29',
+  updatedHuman: 'December 29, 2026',
   // Optional: form backend URL (Formspree, CRM webhook). Empty = the form opens the visitor's email app.
   formEndpoint: '',
 };

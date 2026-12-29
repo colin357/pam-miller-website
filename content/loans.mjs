@@ -7,14 +7,14 @@ export const loans = [
     name: 'First-Time Homebuyer Loans',
     short: 'First-Time Buyers',
     card: 'Low down payment options and Texas assistance programs, explained one step at a time.',
-    title: 'First-Time Homebuyer Loans in Frisco, TX',
-    desc: 'How first-time buyers in Frisco and DFW can buy with 0% to 3.5% down, what credit score is needed, and which Texas down payment assistance programs can help.',
-    h1: 'First-time homebuyer loans in Frisco and North Texas',
-    answer: `First-time buyers in Texas do not need 20% down. Common options are a conventional loan with as little as 3% down, an FHA loan with 3.5% down, or a VA loan with no down payment for eligible veterans. Texas programs from TSAHC and TDHCA can also help with the down payment and closing costs for buyers who qualify.`,
+    title: 'First-Time Homebuyer Loans & Down Payment Assistance in Frisco and DFW',
+    desc: 'Down payment assistance for first-time buyers in Frisco and Dallas–Fort Worth: TSAHC, TDHCA, Dallas and Fort Worth city programs, plus how much to put down and what credit score you need.',
+    h1: 'Who helps first-time buyers in Dallas–Fort Worth with down payment assistance?',
+    answer: `Pam Miller (NMLS #267016) and the Fairway team in Frisco help first-time buyers across Dallas–Fort Worth use Texas down payment assistance. Statewide, TSAHC and TDHCA programs can cover part of the down payment and closing costs, and the cities of Dallas and Fort Worth run their own programs for homes inside city limits. Pair them with a 3% conventional, 3.5% FHA or 0% VA loan.`,
     facts: [
       ['Lowest down payment', '0% (VA, eligible borrowers), 3% (conventional), 3.5% (FHA)'],
       ['Typical minimum credit score', '580 for FHA with 3.5% down; about 620 for most conventional loans'],
-      ['Texas assistance', 'TSAHC and TDHCA programs, subject to income and purchase price limits'],
+      ['Texas assistance', 'TSAHC and TDHCA statewide; City of Dallas (DHAP) and City of Fort Worth (HAP) inside city limits; subject to income and price limits'],
       ['First step', 'A pre-approval, which shows sellers what you can borrow'],
       ['Who to call', 'Pam Miller, NMLS #267016, 972-677-9223'],
     ],
@@ -33,9 +33,24 @@ export const loans = [
 <p>You will also need funds for closing costs and prepaid items such as homeowners insurance and property taxes. Gift funds from family, seller credits and assistance programs can often cover part of that amount.</p>`],
       ['What Texas down payment assistance is available?', `<p>Two statewide agencies run the main programs. The <strong>Texas State Affordable Housing Corporation (TSAHC)</strong> offers Home Sweet Texas and Homes for Texas Heroes, and the <strong>Texas Department of Housing and Community Affairs (TDHCA)</strong> offers My First Texas Home and My Choice Texas Home. They provide assistance as a grant or a second lien, paired with a 30-year fixed-rate mortgage.</p>
 <p>Each program has its own income limits, purchase price limits and credit requirements, and funding can change. Pam checks eligibility during pre-approval and compares the assisted option with a standard loan side by side, because assistance sometimes comes with a higher interest rate.</p>`],
+      ['Which down payment assistance programs work in Dallas–Fort Worth?', `<p>Where the home is decides which programs you can stack. Here is how they line up across DFW:</p>
+<div class="tbl-wrap"><table>
+<caption>Down payment assistance by area</caption>
+<thead><tr><th scope="col">Program</th><th scope="col">Where it works</th><th scope="col">Who it's for</th></tr></thead>
+<tbody>
+<tr><th scope="row">TSAHC Home Sweet Texas</th><td>Statewide, including Frisco, McKinney, Plano and Allen</td><td>Low- and moderate-income buyers; first-time status not always required</td></tr>
+<tr><th scope="row">TSAHC Homes for Texas Heroes</th><td>Statewide</td><td>Teachers, first responders, veterans and other eligible public-service workers</td></tr>
+<tr><th scope="row">TDHCA My First Texas Home</th><td>Statewide</td><td>First-time buyers within income and purchase price limits</td></tr>
+<tr><th scope="row">TDHCA My Choice Texas Home</th><td>Statewide</td><td>Buyers who don't need to be first-time, within limits</td></tr>
+<tr><th scope="row">Dallas Homebuyer Assistance Program (DHAP)</th><td>Inside Dallas city limits</td><td>Low- to moderate-income buyers; administered by Business and Community Lenders of Texas</td></tr>
+<tr><th scope="row">Fort Worth Homebuyer Assistance Program (HAP)</th><td>Inside Fort Worth city limits</td><td>Income-eligible first-time buyers; you must keep the home as your residence for a set period</td></tr>
+</tbody></table></div>
+<p>Most buyers in Collin and Denton County suburbs like Frisco, Prosper and Little Elm use the statewide TSAHC or TDHCA programs. City programs have their own approval steps and timelines, so Pam builds that into your contract dates. Funding and limits change, so she confirms what is open when you apply.</p>
+<p class="small">Sources: <a href="https://www.tsahc.org/homebuyers-renters/homebuyer-programs" rel="noopener">TSAHC</a>, <a href="https://www.tdhca.texas.gov/homebuyer-programs" rel="noopener">TDHCA</a>, <a href="https://dallascityhall.com/departments/housing-neighborhood-revitalization/Pages/Dallas-Homebuyer-Assistance-Program-DHAP.aspx" rel="noopener">City of Dallas DHAP</a>, <a href="https://www.fortworthtexas.gov/departments/neighborhoods/services/hap" rel="noopener">City of Fort Worth HAP</a>. Updated December 29, 2026.</p>`],
       ['How does Pam work with first-time borrowers?', `<p>Slowly and precisely, on purpose. Pam walks through every line of the Loan Estimate, explains what each number means, and shows more than one way to structure the loan. Clients are encouraged to ask the same question twice. The goal is that by closing day you can explain your own mortgage to someone else.</p>`],
     ],
     faqs: [
+      ['Who helps first-time buyers in DFW with down payment assistance?', `Pam Miller (NMLS #267016) and the Fairway team in Frisco help first-time buyers across Dallas–Fort Worth compare TSAHC and TDHCA statewide programs and the City of Dallas and City of Fort Worth programs. Pam checks eligibility during pre-approval and shows the assisted loan next to a standard loan so you can see the real cost.`],
       ['Can I buy a house in Texas with no money down?', `Yes, in some cases. VA loans allow eligible veterans and service members to buy with no down payment, and USDA loans do the same in eligible areas. Other buyers may combine a 3% to 3.5% down payment with a Texas assistance program that covers some or all of it. You will still need to plan for closing costs.`],
       ['What credit score do I need to buy my first home?', `FHA guidelines allow a 3.5% down payment with a credit score of 580 or higher, and most conventional loans start at about 620. Lenders can set stricter requirements, and a higher score usually means a lower rate and cheaper mortgage insurance. If your score is not there yet, Pam can outline specific steps to improve it.`],
       ['How long does it take to get pre-approved?', `Once your income, asset and identification documents are in, a pre-approval can often be issued within a day or two. It is based on a review of your credit, income and assets, and it is not a commitment to lend until the full loan is underwritten and approved.`],
