@@ -2,7 +2,7 @@
 
 export const SITE = {
   // TODO before launch: replace with the real domain. Used for canonical URLs, sitemap and schema.
-  url: 'https://www.pammillerhomeloans.com',
+  url: 'https://www.friscotxhomeloan.com',
   name: 'Pam Miller Home Loans',
   tagline: 'Fairway Independent Mortgage Corporation · Frisco, Texas',
   updated: '2026-12-29',
